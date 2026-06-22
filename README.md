@@ -3,3 +3,5 @@
 
 
 "Quick test" is a convenient website for conducting online tests and quizzes. Here you can create your own tests and quizzes, as well as use ready-made options from other users. Additionally, you can use the help of a neural network to generate tests.
+
+user_service: https://github.com/RobikRobi/user_service_QR.git
